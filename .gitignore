@@ -38,3 +38,6 @@ next-env.d.ts
 !/public/images/background.png
 /public/uploads/*
 !/public/uploads/.gitkeep
+
+/build-out/
+/refill-cpanel-deploy.zip
